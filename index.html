@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>LSH Document Search</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>LSH Document Similarity Search</h1>
+
+  <div class="panel">
+    <label>Query Document ID</label>
+    <input id="docId" type="number" value="2154">
+
+    <label>Top K</label>
+    <input id="topk" type="number" value="5">
+
+    <label>Similarity Threshold</label>
+    <input id="threshold" type="number" step="0.1" value="0.4">
+
+    <button onclick="search()">Search</button>
+  </div>
+
+  <pre id="output"></pre>
+
+  <script src="app.js"></script>
+</body>
+</html>
